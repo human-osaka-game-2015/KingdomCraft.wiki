@@ -1,4 +1,4 @@
-#KingdomCraft
+#KingdomCraft - Wiki
   
 ##Pull requestsの書き方  
 * issuesのリンクを付ける
