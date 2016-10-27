@@ -1,7 +1,7 @@
-###Issuesの書き方 
+###Issues
 * 対応するPull requestがある場合は本文にリンクを付ける
 
-###Pull requestsの書き方  
+###Pull requests  
 * issuesのリンクを付ける
 * レビューをして欲しいときはタグで レビューしてください を追加する
 
