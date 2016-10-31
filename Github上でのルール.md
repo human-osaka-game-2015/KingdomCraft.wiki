@@ -1,5 +1,6 @@
 ###Issues
 * 対応するPull requestがある場合は本文にリンクを付ける
+* issueは開いた人間が閉じる
 
 ###Pull requests  
 * issuesのリンクを付ける
