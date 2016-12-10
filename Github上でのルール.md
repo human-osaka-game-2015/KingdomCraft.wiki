@@ -7,6 +7,7 @@
 ###Pull requests  
 * 対応するissueは必ず作成して、本文中にリンクを付ける
 * レビューをして欲しいときはlabelで review を付ける
+* レビューしてもらいたい人はAssigneesに追加する
 
 ###Projects
 * プロジェクトのCardはissueから作成する
